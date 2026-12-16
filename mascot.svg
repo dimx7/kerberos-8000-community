@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="title description">
+  <title id="title">Kerberos guardian</title>
+  <desc id="description">A three-headed hound in indigo armor with amber eyes, framed by a circular seal.</desc>
+  <defs>
+    <radialGradient id="halo">
+      <stop stop-color="#314866"/>
+      <stop offset="1" stop-color="#142034"/>
+    </radialGradient>
+    <linearGradient id="fur" x1="0" x2="0.8" y1="0" y2="1">
+      <stop stop-color="#8298b4"/>
+      <stop offset=".48" stop-color="#465b77"/>
+      <stop offset="1" stop-color="#24334d"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="0" x2="0.28" y1="0" y2="1">
+      <stop stop-color="#5a7291"/>
+      <stop offset="1" stop-color="#1b2b44"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" x2="0.25" y1="0" y2="1">
+      <stop stop-color="#ffec96"/>
+      <stop offset="1" stop-color="#dc952a"/>
+    </linearGradient>
+    <g id="sentinel">
+      <path d="M92 184 73 160 60 146 41 142 30 127 49 113 55 95 71 81 65 51 98 69 113 65 135 82 150 113 152 160 127 184Z"
+            fill="url(#plate)" stroke="#0a1424" stroke-width="4" stroke-linejoin="round"/>
+      <path d="m75 63 17 10-12 9Z" fill="#121e31"/>
+      <path d="m52 113 19-17 26-9 24 11-19 20-20 1-13 12-29-1Z" fill="#556e8f"/>
+      <path d="m71 108 21-4-10 10-9 1Z" fill="url(#amber)"/>
+      <path d="m78 107 4-1-2 7-3 1Z" fill="#282037"/>
+      <path d="m32 127 13-7 12 4-6 10-14 3Z" fill="#0b1628"/>
+      <path d="m48 140 34-8 16-14-6 16-13 11-13 1 11 8 21-5-21 17-11-8Z" fill="#233450"/>
+      <path d="m68 145 11-2-5 8Z" fill="#bccce0"/>
+      <path d="m99 116 25-16 13 13-13 9-10 46-16 8 9-29Z" fill="#334a67"/>
+      <path d="m90 174 23-10 8 13-20 13Z" fill="#141f32" stroke="#60738a" stroke-width="2"/>
+      <path d="m94 177 18-9 3 6-17 10Z" fill="url(#amber)"/>
+    </g>
+  </defs>
+
+  <circle cx="160" cy="118" r="101" fill="url(#halo)" stroke="#597090" stroke-width="1.5"/>
+  <circle cx="160" cy="118" r="92" fill="none" stroke="#88a2c2" stroke-opacity=".32" stroke-width="1"/>
+  <path d="M88 46a102 102 0 0 1 33-21m78 0a102 102 0 0 1 33 21M53 109l-6 9 6 9m214-18 6 9-6 9"
+        fill="none" stroke="#e8b550" stroke-width="2" stroke-linecap="round"/>
+  <path d="m53 151-21 16m235-16 21 16M78 186l-15 9m179-9 15 9"
+        fill="none" stroke="#6e89ad" stroke-opacity=".55" stroke-width="1.5" stroke-linecap="round"/>
+
+  <use href="#sentinel"/>
+  <use href="#sentinel" transform="translate(320 0) scale(-1 1)"/>
+
+  <path d="m105 143-13 26 19 29 24 14 25 15 25-15 24-14 19-29-13-26Z"
+        fill="url(#plate)" stroke="#0a1424" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m108 166 24 22 28 11 28-11 24-22-9 25-43 29-43-29Z" fill="#263951"/>
+  <path d="m121 183 39 15 39-15-10 12-29 12-29-12Z" fill="url(#amber)"/>
+  <path d="m155 199 5-6 5 6-5 10Z" fill="#ffea95"/>
+
+  <path d="m106 103 7-21-9-53 34 31 22-4 22 4 34-31-9 53 7 21-8 35-20 33-26 16-26-16-20-33Z"
+        fill="url(#fur)" stroke="#0a1424" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m111 42 17 24-11 11Z" fill="#25364e"/>
+  <path d="m209 42-17 24 11 11Z" fill="#25364e"/>
+  <path d="m115 93 23-24 22 3 22-3 23 24-21-11-24 15-24-15Z" fill="#9aabc0"/>
+  <path d="m160 78 8 10-8 8-8-8Z" fill="url(#amber)"/>
+  <path d="m114 101 23-5 20 17-23 11-16-8Zm92 0-23-5-20 17 23 11 16-8Z" fill="#1b2b43"/>
+  <path d="m120 105 15-1 15 9-16 2-9-3Zm80 0-15-1-15 9 16 2 9-3Z" fill="url(#amber)"/>
+  <path d="m134 105 5 2-2 8-4-1Zm52 0-5 2 2 8 4-1Z" fill="#29243a"/>
+  <path d="m116 120 18 10 14-9 12-14 12 14 14 9 18-10-12 29-17 15-15 6-15-6-17-15Z" fill="#8498b2"/>
+  <path d="m137 144 11-4 12 7 12-7 11 4-8 16-15 7-15-7Z" fill="#1a2639"/>
+  <path d="m144 145 8 2-3 7Zm32 0-8 2 3 7Z" fill="#edf1f7"/>
+  <path d="m149 131 11-5 11 5-3 8-8 4-8-4Z" fill="#111d2e"/>
+  <path d="m151 131 9-3 9 3-9 2Z" fill="#b3c2d5" opacity=".6"/>
+  <path d="m133 163 16 7 11 4 11-4 16-7-10 12-17 10-17-10Z" fill="#405875"/>
+
+  <path d="m153 222 7 4 7-4" fill="none" stroke="#e8b550" stroke-width="2" stroke-linecap="round"/>
+</svg>

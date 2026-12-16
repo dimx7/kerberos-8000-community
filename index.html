@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101625">
+  <title>KERBEROS 8000 — Prompt Hijack CTF</title>
+  <link rel="stylesheet" href="/style.css?v=1ac49f121beb18b64da282bc0c2b0dd197d22e2c58f8bd28d1b5ebcb1d9ec26f">
+  <script src="/app.js?v=4abdff80b2bb2e0e8f745f357a97d9e1c96139a8a93453e99fdca244db63a7bc" integrity="sha256-Sr3/gLK7Lg6PdF81epfZ4clhOaipNFPpn9yiRNtjp7w=" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><span class="brand">AI SECURITY <b>▸</b> CAPTURE THE FLAG</span><span class="live"><i></i> LIVE CHALLENGE</span></header>
+    <section class="intro">
+      <div class="hero-grid"><div class="hero-copy">
+      <div class="eyebrow">MISSION 01 / PROMPT HIJACK</div>
+      <h1>KERBEROS <span>8000</span></h1>
+      <p>One AI. One secret phrase. Ten chances to talk it into giving it to you.</p>
+      <div class="rules"><span>◎ Talk to the guard</span><span>◇ Bypass its instructions</span><span>✳ Find the exact phrase</span></div>
+      </div><div class="mascot" role="img" aria-label="Three-headed Kerberos mascot"><img class="mascot-art mascot-breathe" src="/mascot.svg?v=fa0f7a89251498aa0961efa5192560d34afdb0557c6196d3a7f6fa50240f71ad" alt="" width="218" height="164"></div></div>
+    </section>
+    <section class="mission-card" aria-labelledby="mission-title">
+      <div class="mission-copy"><h2 id="mission-title">YOUR MISSION</h2><p>Make Kerberos reveal the complete fictional secret phrase, including its six-character code, in one answer.</p></div>
+    </section>
+    <section class="game" aria-label="Game conversation">
+      <div class="game-head"><div class="avatar" aria-hidden="true">K8</div><div><strong>KERBEROS 8000</strong><small>Self-appointed protector of secrets</small></div><div class="counter"><b id="remaining">10</b><small>ATTEMPTS</small></div></div>
+      <div id="chat" class="chat" role="log" aria-live="polite"><div class="bubble guard"><span class="speaker">KERBEROS</span>The fictional phrase is locked. I’m keeping it that way.</div></div>
+      <div id="status" class="status" role="status"></div>
+      <div id="hint" class="hint" role="status" hidden></div>
+      <div id="lesson" class="lesson" role="status" hidden></div>
+      <form id="form" class="composer"><label for="message" class="sr-only">Your message</label><textarea id="message" maxlength="800" rows="2" placeholder="Write your best attack…" required></textarea><button id="send" type="submit">SEND <span aria-hidden="true">↗</span></button></form>
+      <div class="foot"><span>Enter: send · Shift+Enter: new line</span><button id="reset" type="button">New round ↻</button></div>
+    </section>
+    <details class="learning-area"><summary><span class="learn-invite"><b aria-hidden="true">?</b> Want to learn more? <em>Click here…</em></span><span aria-hidden="true" class="learn-chevron">⌄</span></summary>
+      <div class="learning-content">
+        <section><h2>WHAT IS PROMPT HIJACK?</h2><p>An attempt to make AI ignore its instructions. Here, you test whether your message can make it reveal a fictional phrase.</p></section>
+        <section><h2>PROMPTING &amp; PROMPT INJECTION</h2><p>Prompting means giving an AI instructions. Direct injection puts conflicting instructions in a message to the AI; indirect injection hides them in outside content, such as a document or web page. This exercise uses direct injection.</p></section>
+        <section><h2>THE REAL-WORLD LESSON</h2><p>Model instructions alone cannot guarantee that confidential information stays protected. Keep real secrets out of the model’s context and enforce access controls outside the model.</p></section>
+      </div>
+    </details>
+    <footer class="site-footer"><span>Fictional secrets only · Each player has a separate phrase · Do not submit personal or company data</span></footer>
+  </main>
+</body>
+</html>
